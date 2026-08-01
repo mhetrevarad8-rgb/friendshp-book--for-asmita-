@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Memories ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:30px;
+
+background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#8e44ad);
+
+background-size:400% 400%;
+
+animation:bg 12s infinite alternate;
+
+}
+
+
+@keyframes bg{
+
+0%{
+background-position:0% 50%;
+}
+
+100%{
+background-position:100% 50%;
+}
+
+}
+
+
+
+/* Main Page */
+
+
+.book{
+
+width:95%;
+
+max-width:1000px;
+
+padding:45px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(20px);
+
+border-radius:35px;
+
+border:1px solid rgba(255,255,255,.3);
+
+box-shadow:0 20px 60px rgba(0,0,0,.5);
+
+}
+
+
+
+/* Heading */
+
+
+.heading{
+
+text-align:center;
+
+}
+
+
+.small{
+
+color:#ffd86b;
+
+letter-spacing:4px;
+
+font-size:14px;
+
+}
+
+
+h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:75px;
+
+color:white;
+
+text-shadow:
+
+0 0 15px pink,
+
+0 0 35px hotpink;
+
+}
+
+
+.heading p{
+
+color:white;
+
+font-size:18px;
+
+margin-top:15px;
+
+line-height:30px;
+
+}
+
+
+.line{
+
+width:180px;
+
+height:3px;
+
+background:linear-gradient(to right,transparent,gold,transparent);
+
+margin:30px auto;
+
+}
+
+
+
+/* Memory Grid */
+
+
+.memories{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:25px;
+
+}
+
+
+
+.memory{
+
+padding:30px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.12);
+
+border:1px solid rgba(255,255,255,.25);
+
+transition:.5s;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+.memory:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 35px rgba(255,216,107,.5);
+
+}
+
+
+
+.memory::before{
+
+content:"";
+
+position:absolute;
+
+top:-50px;
+
+right:-50px;
+
+width:120px;
+
+height:120px;
+
+background:rgba(255,216,107,.2);
+
+border-radius:50%;
+
+}
+
+
+
+.icon{
+
+font-size:45px;
+
+}
+
+
+.memory h2{
+
+color:#ffd86b;
+
+margin-top:15px;
+
+font-size:24px;
+
+}
+
+
+
+.memory p{
+
+color:white;
+
+margin-top:10px;
+
+line-height:28px;
+
+font-size:15px;
+
+}
+
+
+
+/* Final Note */
+
+
+.note{
+
+margin-top:40px;
+
+padding:30px;
+
+text-align:center;
+
+background:rgba(255,255,255,.1);
+
+border-radius:30px;
+
+}
+
+
+
+.note h2{
+
+font-family:'Great Vibes',cursive;
+
+font-size:45px;
+
+color:#ffd86b;
+
+}
+
+
+
+.note p{
+
+color:white;
+
+margin-top:15px;
+
+line-height:30px;
+
+}
+
+
+
+button{
+
+margin-top:30px;
+
+padding:15px 45px;
+
+border:none;
+
+border-radius:50px;
+
+background:linear-gradient(45deg,#ff6fa5,#ffd86b);
+
+font-weight:bold;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 30px gold;
+
+}
+
+
+
+@media(max-width:700px){
+
+h1{
+
+font-size:50px;
+
+}
+
+
+.memories{
+
+grid-template-columns:1fr;
+
+}
+
+
+.book{
+
+padding:25px;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<div class="book">
+
+
+
+<div class="heading">
+
+
+<div class="small">
+PRECIOUS MOMENTS
+</div>
+
+
+<h1>
+Our Beautiful Memories
+</h1>
+
+
+<p>
+
+Every friendship is made of little moments that become priceless memories.
+These are some special chapters of our journey together, Asmita ❤️
+
+</p>
+
+
+<div class="line"></div>
+
+
+</div>
+
+
+
+
+<div class="memories">
+
+
+
+<div class="memory">
+
+<div class="icon">🎓</div>
+
+<h2>
+Start Memories
+</h2>
+
+<p>
+
+The beginning of our journey introduced me to a person who slowly became one of the most special friends in my life.
+
+</p>
+
+</div>
+
+
+
+
+<div class="memory">
+
+<div class="icon">📚</div>
+
+<h2>
+Love & Support
+</h2>
+
+<p>
+
+Some people enter our lives as strangers but leave a permanent place in our hearts. Meeting you was one of the greatest blessings of my life..
+
+</p>
+
+</div>
+
+
+
+
+<div class="memory">
+
+<div class="icon">😂</div>
+
+<h2>
+Laughs & Conversations
+</h2>
+
+<p>
+
+From silly jokes to unforgettable conversations, every moment with you became a memory I'll treasure forever."
+
+</p>
+
+</div>
+
+
+
+
+<div class="memory">
+
+<div class="icon">🌈</div>
+
+<h2>
+Sister From Another Mother.
+</h2>
+
+<p>
+
+Blood doesn't define family—love, trust, and endless care do. Thank you for becoming the sister life chose for me."
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<div class="note">
+
+<h2>
+A Memory To Keep Forever ❤️
+</h2>
+
+
+<p>
+
+Thank you for being a beautiful part of my journey.
+The memories we created will always have a special place in my heart.
+
+</p>
+
+
+<button onclick="location.href='page5.html'">
+
+Final Letter 💌
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</body>
+
+</html>

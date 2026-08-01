@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Friendship Book | Asmita❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(-45deg,#1d2671,#5f2c82,#ff6ec7,#6a11cb,#2575fc);
+background-size:500% 500%;
+animation:bg 15s ease infinite;
+position:relative;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
+}
+
+/* Floating Stars */
+
+.star{
+
+position:absolute;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+box-shadow:0 0 12px white;
+animation:twinkle 3s infinite;
+
+}
+
+.star:nth-child(1){top:10%;left:15%;}
+.star:nth-child(2){top:25%;left:75%;}
+.star:nth-child(3){top:80%;left:18%;}
+.star:nth-child(4){top:70%;left:90%;}
+.star:nth-child(5){top:15%;left:55%;}
+.star:nth-child(6){top:55%;left:30%;}
+.star:nth-child(7){top:40%;left:10%;}
+.star:nth-child(8){top:88%;left:65%;}
+
+@keyframes twinkle{
+
+0%,100%{
+opacity:.2;
+transform:scale(1);
+}
+
+50%{
+opacity:1;
+transform:scale(2);
+}
+
+}
+
+/* Hearts */
+
+.heart{
+
+position:absolute;
+font-size:22px;
+animation:float 8s linear infinite;
+opacity:.4;
+
+}
+
+.heart:nth-child(9){
+
+left:8%;
+bottom:-30px;
+animation-delay:0s;
+
+}
+
+.heart:nth-child(10){
+
+left:28%;
+bottom:-50px;
+animation-delay:2s;
+
+}
+
+.heart:nth-child(11){
+
+left:50%;
+bottom:-40px;
+animation-delay:4s;
+
+}
+
+.heart:nth-child(12){
+
+left:75%;
+bottom:-30px;
+animation-delay:1s;
+
+}
+
+.heart:nth-child(13){
+
+left:90%;
+bottom:-50px;
+animation-delay:5s;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:0;
+}
+
+20%{
+opacity:.5;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+
+/* Main Card */
+
+.book{
+
+width:90%;
+max-width:850px;
+padding:55px;
+border-radius:30px;
+
+background:rgba(255,255,255,.13);
+
+backdrop-filter:blur(20px);
+
+border:2px solid rgba(255,255,255,.25);
+
+box-shadow:
+
+0 15px 50px rgba(0,0,0,.45),
+
+0 0 35px rgba(255,255,255,.18);
+
+text-align:center;
+
+position:relative;
+
+overflow:hidden;
+
+animation:appear 2s;
+
+}
+
+@keyframes appear{
+
+from{
+
+transform:scale(.8);
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+opacity:1;
+
+}
+
+}
+
+/* Animated Border */
+
+.book::before{
+
+content:'';
+
+position:absolute;
+
+top:-50%;
+left:-50%;
+
+width:200%;
+height:200%;
+
+background:conic-gradient(
+
+transparent,
+gold,
+transparent,
+white,
+transparent,
+pink,
+transparent
+
+);
+
+animation:rotate 7s linear infinite;
+
+}
+
+.book::after{
+
+content:'';
+
+position:absolute;
+
+inset:4px;
+
+background:rgba(15,15,35,.88);
+
+border-radius:28px;
+
+z-index:1;
+
+}
+
+.content{
+
+position:relative;
+
+z-index:2;
+
+}
+
+/* Ribbon */
+
+.ribbon{
+
+position:absolute;
+
+top:0;
+
+right:35px;
+
+width:40px;
+
+height:130px;
+
+background:linear-gradient(#ff3b7d,#ff89c2);
+
+z-index:3;
+
+border-radius:0 0 10px 10px;
+
+box-shadow:0 0 20px rgba(255,20,147,.6);
+
+}
+
+.ribbon::after{
+
+content:'';
+
+position:absolute;
+
+bottom:-18px;
+
+left:0;
+
+border-left:20px solid transparent;
+
+border-right:20px solid transparent;
+
+border-top:18px solid #ff3b7d;
+
+}
+
+@keyframes rotate{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+.subtitle{
+
+color:#ffd86b;
+
+letter-spacing:4px;
+
+font-size:15px;
+
+margin-bottom:18px;
+
+}
+
+h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:72px;
+
+color:white;
+
+text-shadow:
+
+0 0 10px #fff,
+
+0 0 20px hotpink,
+
+0 0 35px deeppink;
+
+animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:
+
+0 0 10px white,
+
+0 0 20px hotpink,
+
+0 0 30px deeppink;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 20px white,
+
+0 0 40px hotpink,
+
+0 0 60px deeppink;
+
+}
+
+}
+
+.friend{
+
+font-size:36px;
+
+color:#ffd86b;
+
+margin-top:15px;
+
+font-weight:600;
+
+}
+
+.quote{
+
+margin-top:35px;
+
+font-size:20px;
+
+line-height:34px;
+
+color:#f8f8f8;
+
+font-style:italic;
+
+}
+
+.line{
+
+width:180px;
+
+height:3px;
+
+background:linear-gradient(to right,transparent,gold,transparent);
+
+margin:35px auto;
+
+}
+
+.author{
+
+font-size:23px;
+
+color:white;
+
+margin-top:25px;
+
+}
+
+.author span{
+
+color:#ffd86b;
+
+font-weight:bold;
+
+}
+
+button{
+
+margin-top:45px;
+
+padding:17px 45px;
+
+font-size:18px;
+
+font-weight:bold;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+background:linear-gradient(45deg,#ff5ea8,#ffd86b);
+
+color:#222;
+
+transition:.4s;
+
+box-shadow:0 0 20px rgba(255,255,255,.4);
+
+}
+
+button:hover{
+
+transform:translateY(-6px) scale(1.05);
+
+box-shadow:0 0 40px gold;
+
+}
+
+.footer{
+
+margin-top:35px;
+
+color:#ddd;
+
+font-size:15px;
+
+letter-spacing:2px;
+
+}
+
+@media(max-width:768px){
+
+.book{
+
+padding:35px 25px;
+
+}
+
+h1{
+
+font-size:48px;
+
+}
+
+.friend{
+
+font-size:26px;
+
+}
+
+.quote{
+
+font-size:17px;
+
+line-height:28px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="star"></div>
+<div class="star"></div>
+<div class="star"></div>
+<div class="star"></div>
+<div class="star"></div>
+<div class="star"></div>
+<div class="star"></div>
+<div class="star"></div>
+
+<div class="heart">❤️</div>
+<div class="heart">💖</div>
+<div class="heart">💕</div>
+<div class="heart">💗</div>
+<div class="heart">💞</div>
+
+<div class="book">
+
+<div class="ribbon"></div>
+
+<div class="content">
+
+<div class="subtitle">
+A BOOK WRITTEN WITH LOVE
+</div>
+
+<h1>Friendship Book</h1>
+
+<div class="friend">
+For My Best Friend,<br>
+Asmita ❤️
+</div>
+
+<div class="line"></div>
+
+<div class="quote">
+
+"Some people walk into our lives and make everything brighter. Thank you for being the reason behind countless smiles, unforgettable memories, endless laughter, and the beautiful journey of true friendship."
+
+</div>
+
+<div class="author">
+
+With Endless Love & Respect,<br>
+
+<span>— Varad</span>
+
+</div>
+
+<button onclick="location.href='page2.html'">
+📖 Open The Book
+</button>
+
+<div class="footer">
+
+✨ Forever Friends • Forever Memories ✨
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

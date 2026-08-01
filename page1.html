@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Friendship Story | Asmita❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+
+background:linear-gradient(-45deg,#1a1a40,#702963,#c850c0,#4158d0);
+
+background-size:400% 400%;
+animation:bgmove 12s infinite alternate;
+
+overflow-x:hidden;
+
+}
+
+@keyframes bgmove{
+
+0%{
+background-position:0% 50%;
+}
+
+100%{
+background-position:100% 50%;
+}
+
+}
+
+
+/* Floating Glow */
+
+.circle{
+
+position:absolute;
+border-radius:50%;
+filter:blur(50px);
+opacity:.5;
+
+}
+
+.circle1{
+
+width:250px;
+height:250px;
+background:#ff7eb3;
+top:5%;
+left:5%;
+
+}
+
+.circle2{
+
+width:300px;
+height:300px;
+background:#7afcff;
+bottom:5%;
+right:5%;
+
+}
+
+
+/* Main Book */
+
+.book{
+
+width:95%;
+max-width:900px;
+
+padding:45px;
+
+background:rgba(255,255,255,0.12);
+
+backdrop-filter:blur(18px);
+
+border-radius:35px;
+
+border:1px solid rgba(255,255,255,.3);
+
+box-shadow:
+
+0 20px 60px rgba(0,0,0,.45);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+/* Top Ribbon */
+
+.ribbon{
+
+position:absolute;
+
+top:0;
+right:45px;
+
+width:45px;
+height:120px;
+
+background:linear-gradient(#ff4b91,#ffb6d9);
+
+border-radius:0 0 15px 15px;
+
+box-shadow:0 0 25px #ff4b91;
+
+}
+
+
+/* Heading */
+
+.heading{
+
+text-align:center;
+
+position:relative;
+
+}
+
+
+.small-title{
+
+color:#ffd86b;
+
+letter-spacing:4px;
+
+font-size:14px;
+
+}
+
+
+h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:70px;
+
+color:white;
+
+margin-top:10px;
+
+text-shadow:
+
+0 0 15px pink,
+0 0 30px hotpink;
+
+}
+
+
+.divider{
+
+height:3px;
+
+width:180px;
+
+margin:25px auto;
+
+background:linear-gradient(to right,transparent,gold,transparent);
+
+}
+
+
+.intro{
+
+text-align:center;
+
+color:white;
+
+font-size:18px;
+
+line-height:32px;
+
+}
+/* Timeline Section */
+
+.timeline{
+
+margin-top:45px;
+
+position:relative;
+
+padding-left:30px;
+
+}
+
+
+.timeline::before{
+
+content:"";
+
+position:absolute;
+
+left:8px;
+
+top:0;
+
+height:100%;
+
+width:3px;
+
+background:linear-gradient(
+to bottom,
+gold,
+pink,
+transparent
+);
+
+}
+
+
+.event{
+
+position:relative;
+
+margin-bottom:35px;
+
+padding:25px;
+
+background:rgba(255,255,255,.12);
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+animation:slide 1s ease;
+
+}
+
+
+@keyframes slide{
+
+from{
+
+opacity:0;
+
+transform:translateX(-40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+.event::before{
+
+content:"";
+
+position:absolute;
+
+left:-38px;
+
+top:25px;
+
+width:18px;
+
+height:18px;
+
+background:#ffd86b;
+
+border-radius:50%;
+
+box-shadow:0 0 20px gold;
+
+}
+
+
+.date{
+
+font-size:24px;
+
+font-weight:700;
+
+color:#ffd86b;
+
+margin-bottom:10px;
+
+}
+
+
+.event p{
+
+color:white;
+
+font-size:16px;
+
+line-height:30px;
+
+}
+
+
+/* Special Friendship Box */
+
+.friendship-box{
+
+margin-top:35px;
+
+padding:30px;
+
+border-radius:30px;
+
+background:linear-gradient(
+135deg,
+rgba(255,255,255,.18),
+rgba(255,255,255,.05)
+);
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,.3);
+
+}
+
+
+.friendship-box h2{
+
+font-size:32px;
+
+color:white;
+
+animation:heartBeat 2s infinite;
+
+}
+
+
+@keyframes heartBeat{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+
+
+.friendship-box p{
+
+margin-top:15px;
+
+color:#f8f8f8;
+
+line-height:32px;
+
+font-size:17px;
+
+}
+
+
+/* Quote */
+
+.quote{
+
+margin-top:35px;
+
+text-align:center;
+
+font-family:'Great Vibes',cursive;
+
+font-size:38px;
+
+color:#ffd86b;
+
+text-shadow:0 0 15px gold;
+
+}
+
+
+/* Button */
+
+.next{
+
+display:flex;
+
+justify-content:center;
+
+margin-top:40px;
+
+}
+
+
+button{
+
+padding:15px 45px;
+
+border:none;
+
+border-radius:50px;
+
+background:linear-gradient(45deg,#ff6fa5,#ffd86b);
+
+font-size:17px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+
+button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 30px gold;
+
+}
+
+
+/* Responsive */
+
+@media(max-width:700px){
+
+.book{
+
+padding:25px;
+
+}
+
+
+h1{
+
+font-size:48px;
+
+}
+
+
+.intro{
+
+font-size:15px;
+
+}
+
+
+.event p{
+
+font-size:14px;
+
+line-height:25px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="circle circle1"></div>
+
+<div class="circle circle2"></div>
+
+
+<div class="book">
+
+
+<div class="ribbon"></div>
+
+
+<div class="heading">
+
+<div class="small-title">
+OUR BEAUTIFUL JOURNEY
+</div>
+
+
+<h1>
+Our Friendship Story
+</h1>
+
+
+<div class="divider"></div>
+
+
+<p class="intro">
+
+Every great friendship has a beautiful beginning...
+This is the story of how two classmates became unforgettable friends. ❤️
+
+</p>
+
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="event">
+
+<div class="date">
+June - First Meeting ✨
+</div>
+
+
+<p>
+
+We first met in the my maushi's home June.
+At that time, we were just cousins, unaware that this simple meeting would become the beginning of a beautiful friendship ever.
+
+</p>
+
+
+</div>
+
+
+
+<div class="event">
+
+
+<div class="date">
+September - Friendship Begins 💖
+</div>
+
+
+<p>
+
+During our start of more talk in September, our conversations became more frequent.
+Small talks slowly turned into trust, support, laughter, and countless memorable moments.
+
+That was the moment when our friendship truly started.
+
+</p>
+
+
+</div>
+
+
+<div class="event">
+
+
+<div class="date">
+A Beautiful Bond 🌸
+</div>
+
+
+<p>
+
+From sharing normal conversations and just hii,hello's each other to enjoying every small moment,
+our friendship became one of the most special parts of my life.
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+<div class="friendship-box">
+
+
+<h2>
+Best Friends Forever ❤️
+</h2>
+
+
+<p>
+
+Thank you Asmita for being an amazing friend.
+No matter where life takes us, the memories and happiness we shared will always have a special place in my heart.
+
+</p>
+
+
+</div>
+
+
+<div class="quote">
+
+"Some friendships are not made by time, they are made by beautiful moments."
+
+</div>
+
+
+<div class="next">
+
+<button onclick="location.href='page3.html'">
+
+Continue Our Story 📖
+
+</button>
+
+</div>
+
+
+</div>
+
+
+</body>
+
+</html>
